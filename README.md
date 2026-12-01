@@ -56,12 +56,13 @@ My current focus is distributed systems design. I also keep a hand in frontend w
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| [**ThoughtAlchemy**](https://github.com/garimatanejaa/ThoughtAlchemy) | Generative AI platform that turns raw ideas into pitches, creative content and business plans with the Gemini API, behind a JWT-secured dashboard. | React, Node.js, Express, MongoDB |
-| [**FinTrack**](https://github.com/garimatanejaa/FinTrack) | Finance tracker that digitizes receipts with OCR, auto-classifies expenses and surfaces real-time budget insights. | Next.js, Prisma, Clerk, Tailwind |
-| [**MindWelth**](https://github.com/garimatanejaa/mindwelth) | Mental wellness platform with journaling, self-assessments and a conversational support assistant. | React, Node.js, Express, MongoDB |
-<!-- TODO: add Plumb once it has a one-line description and stack:
-| [**Plumb**](https://github.com/garimatanejaa/plumb) | ... | ... |
--->
+| [**Namma Anna**](https://github.com/garimatanejaa/Namma-Anna)<br><sub>[Live demo](https://namma-anna.onrender.com/#live)</sub> | Ride-hailing marketplace for bikes, scooters and autos, simulated across all 243 BBMP wards of Bengaluru. Treats dynamic fees and captain incentives as a control problem, and compares rule-based and trained neural policies on identical days with bootstrap confidence intervals. | Go, React, MapLibre, SSE, Docker |
+| [**Doot**](https://github.com/garimatanejaa/doot)<br><sub>[Live](https://doot-app.fly.dev/)</sub> | Lets your AI agent ask a colleague's AI agent instead of the colleague. Answers come over the A2A protocol from a shared notes folder, with per-topic policy (auto, ask first, never), owner approval, secret redaction and an append-only audit log. | Go, A2A, Fly.io |
+| [**plumb**](https://github.com/garimatanejaa/plumb) | Notes that know when they are stale. Attaches checkable evidence to claims in `CLAUDE.md`, `AGENTS.md` and other agent memory files, and re-verifies them against the codebase. No embeddings or LLM judgment, CI-friendly exit codes, single static binary. | Go (standard library) |
+| [**Archetype**](https://github.com/garimatanejaa/System-Design-100)<br><sub>[Live site](https://garimatanejaa.github.io/System-Design-100/)</sub> | Interactive system-design practice site. Each question walks through requirements, schema, an animated architecture diagram, typing drills on verified Java solutions and recall cards. | Next.js, Go, SQLite, GitHub Actions |
+| [**pocket-box**](https://github.com/garimatanejaa/pocket-box) | Tiny terminal arcade with virtual pets that runs beside your coding agents. It shows what each agent is doing, pauses the game when one needs you, and is published on npm and Homebrew. Zero dependencies. | Node.js, Claude Code and Codex plugin |
+
+<sub>Earlier work: [ThoughtAlchemy](https://github.com/garimatanejaa/ThoughtAlchemy) (generative AI ideation platform), [FinTrack](https://github.com/garimatanejaa/FinTrack) (OCR expense tracker), [MindWelth](https://github.com/garimatanejaa/mindwelth) (mental wellness platform).</sub>
 
 ---
 
